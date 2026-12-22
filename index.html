@@ -112,6 +112,7 @@ section{position:relative;z-index:1;padding:100px 80px;}
 .work-card-info .work-tag{margin-bottom:8px;}
 .work-card-info .work-section-title{font-size:15px;margin-bottom:8px;}
 .work-card-info p{font-family:'Rajdhani',sans-serif;font-size:13px;color:var(--dim);line-height:1.6;}
+.work-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:80px;}
 
 /* VIDEO REEL GRID */
 .reel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:80px;}
@@ -127,10 +128,12 @@ section{position:relative;z-index:1;padding:100px 80px;}
 
 @media(max-width:900px){
   .reel-grid{grid-template-columns:repeat(2,1fr);}
+  .work-gallery{grid-template-columns:repeat(2,1fr);}
 }
 
 @media(max-width:600px){
   .reel-grid{grid-template-columns:1fr;}
+  .work-gallery{grid-template-columns:1fr;}
 }
 
 /* DRIVE BANNER */
@@ -422,10 +425,10 @@ function renderNavigation() {
     <div class="section-line"></div>
   </div>
 
-  <!-- WORK 1 - Training Banner (featured left) -->
+  <div class="work-gallery" id="workGallery"></div>
+
   <div class="work-featured reveal">
     <div class="work-img-wrap">
-      <!-- NEW WORK 1 IMAGE -->
       <img src="images/My Work/College to carrer feb.jpg" alt="College to Career Banner" style="width:100%;display:block;" />
     </div>
     <div class="work-card-info">
@@ -433,14 +436,10 @@ function renderNavigation() {
       <div class="work-section-title">College to Career Banner</div>
       <p class="work-section-desc">A vibrant banner designed for the College to Career program, blending modern typography and dynamic color schemes to inspire students.</p>
     </div>
-      </div>
-    </div>
   </div>
 
-  <!-- WORK 3 & 4 - side by side grid -->
   <div class="work-grid-2 reveal">
     <div class="work-card-sm">
-      <!-- NEW WORK 2 IMAGE -->
       <img src="images/My Work/Holi flex.jpg" alt="Holi Flex" style="width:100%;display:block;" />
       <div class="work-card-info">
         <div class="work-tag">FESTIVAL DESIGN</div>
@@ -449,7 +448,6 @@ function renderNavigation() {
       </div>
     </div>
     <div class="work-card-sm">
-      <!-- NEW WORK 3 IMAGE -->
       <img src="images/My Work/dashain post card.jpg" alt="Dashain Post Card" style="width:100%;display:block;" />
       <div class="work-card-info">
         <div class="work-tag">POST CARD</div>
@@ -458,14 +456,14 @@ function renderNavigation() {
       </div>
     </div>
     <div class="work-card-sm">
-      <!-- NEW WORK 4 IMAGE -->
       <img src="images/My Work/magzine design.jpg" alt="Magazine Design" style="width:100%;display:block;" />
       <div class="work-card-info">
         <div class="work-tag">MAGAZINE</div>
         <div class="work-section-title">Magazine Design</div>
         <p>Editorial magazine layout featuring clean lines and engaging visuals for impactful storytelling.</p>
       </div>
-
+    </div>
+  </div>
   <!-- DRIVE BANNER -->
   <div class="drive-banner reveal">
     <div>
@@ -483,98 +481,7 @@ function renderNavigation() {
     <h2 class="section-title">VIDEO REELS</h2>
     <div class="section-line"></div>
   </div>
-  <div class="reel-grid">
-    <div class="reel-card reveal">
-      <div class="reel-video-container">
-        <video controls autoplay muted loop preload="metadata">
-          <source src="images/Reel/AI video (2).mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-title">AI Video</div>
-        <div class="reel-card-desc">Creative exploration with AI technology</div>
-      </div>
-    </div>
-
-    <div class="reel-card reveal">
-      <div class="reel-video-container">
-        <video controls autoplay muted loop preload="metadata">
-          <source src="images/Reel/All Rounder Cook Story.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-title">All Rounder Cook Story</div>
-        <div class="reel-card-desc">Engaging narrative video production</div>
-      </div>
-    </div>
-
-    <div class="reel-card reveal">
-      <div class="reel-video-container">
-        <video controls autoplay muted loop preload="metadata">
-          <source src="images/Reel/Daashain Video.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-title">Daashain Video</div>
-        <div class="reel-card-desc">Festival celebration video content</div>
-      </div>
-    </div>
-
-    <div class="reel-card reveal">
-      <div class="reel-video-container">
-        <video controls autoplay muted loop preload="metadata">
-          <source src="images/Reel/JTI video.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-title">JTI Video</div>
-        <div class="reel-card-desc">Professional commercial production</div>
-      </div>
-    </div>
-
-    <div class="reel-card reveal">
-      <div class="reel-video-container">
-        <video controls autoplay muted loop preload="metadata">
-          <source src="images/Reel/Training Video.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-title">Training Video</div>
-        <div class="reel-card-desc">Educational and instructional content</div>
-      </div>
-    </div>
-
-    <div class="reel-card reveal">
-      <div class="reel-video-container">
-        <video controls autoplay muted loop preload="metadata">
-          <source src="images/Reel/Training on AI.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-title">Training on AI</div>
-        <div class="reel-card-desc">AI education and learning module</div>
-      </div>
-    </div>
-
-    <div class="reel-card reveal">
-      <div class="reel-video-container">
-        <video controls autoplay muted loop preload="metadata">
-          <source src="images/Reel/Training.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-title">Training</div>
-        <div class="reel-card-desc">Professional training and workshops</div>
-      </div>
-    </div>
-  </div>
+  <div class="reel-grid" id="reelGrid"></div>
 </section>
 
 <!-- EXPERIENCE -->
@@ -594,6 +501,11 @@ function renderNavigation() {
     <div class="exp-company">Mysecondteacher</div>
     <div class="exp-duration">▸ 9 MONTHS (2024)</div>
   </div>
+  <div class="exp-card reveal">
+    <div class="exp-role">Motion Graphics Designer</div>
+    <div class="exp-company">merojob</div>
+    <div class="exp-duration">▸ 1.4 YEARS</div>
+  </div>
 </section>
 
 <!-- EDUCATION -->
@@ -604,10 +516,9 @@ function renderNavigation() {
     <div class="section-line"></div>
   </div>
   <div class="edu-grid">
-    <div class="edu-card reveal"><div class="edu-year">2076 BS</div><div class="edu-degree">SLC</div><div class="edu-school">Amenity English Secondary School</div></div>
+    <div class="edu-card reveal"><div class="edu-year">2076 BS</div><div class="edu-degree">SEE</div><div class="edu-school">Amenity English Secondary School</div></div>
     <div class="edu-card reveal"><div class="edu-year">2080 BS</div><div class="edu-degree">Diploma in IT</div><div class="edu-school">Nepal Banepa Polytechnic Institute</div></div>
-    <div class="edu-card reveal"><div class="edu-year">CERTIFICATION</div><div class="edu-degree">Graphic Designing</div><div class="edu-school">Animax Animation Academy</div></div>
-    <div class="edu-card reveal"><div class="edu-year">CERTIFICATION</div><div class="edu-degree">Post Production &amp; VFX</div><div class="edu-school">Animax Animation Academy</div></div>
+    <div class="edu-card reveal"><div class="edu-year">CURRENTLY PURSUING</div><div class="edu-degree">Bachelor's in BCA</div><div class="edu-school">Nepal Animax Animation Academy</div></div>
   </div>
 </section>
 
@@ -656,6 +567,112 @@ const observer = new IntersectionObserver(entries => {
   entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
 }, { threshold: 0.1 });
 
+function renderAdditionalPortfolio() {
+  const additionalImages = [
+    "1.jpg",
+    "5 things to check before hitting apply.jpg",
+    "Be found profile.jpg",
+    "CSA Notice.png",
+    "Career Move.jpg",
+    "Cre.jpg",
+    "Dashain Invitations.jpg",
+    "Dashain stand.jpg",
+    "Email Banner.jpg",
+    "Ghatasthapana Banner.jpg",
+    "Hr kurakani Email banner.jpg",
+    "Interview Schedule.jpg",
+    "Jobs.jpg",
+    "Live jobs.jpg",
+    "Monday management 2.jpg",
+    "Monsoon Offer.png",
+    "Notebook border.jpg",
+    "Pop up.jpg",
+    "Ronb Post.jpg",
+    "SSF post.jpg",
+    "Sales Representives copy.jpg",
+    "Social Media Post.jpg",
+    "Static post.jpg",
+    "Technovate International.jpg",
+    "Tihar Banner Final.jpg",
+    "Turn On.jpg",
+    "Whatsapp.jpg",
+    "Your First Interview post.jpg",
+    "alert.jpg",
+    "festive alloance.jpg",
+    "how to register copy.jpg",
+    "hr kurakani dashain banner.jpg",
+    "hr kurakani.jpg",
+    "interview schedule(1).jpg",
+    "inviation banner.jpg",
+    "oct 08 -4.jpg",
+    "photobooth.jpg",
+    "profile speaks.jpg",
+    "static.jpg",
+    "update profile.jpg",
+    "whatsapp(1).jpg",
+    "whatsaspp horizontal.jpg"
+  ];
+  const gallery = document.getElementById('workGallery');
+
+  gallery.innerHTML = additionalImages.map(filename => {
+    const src = `images/My Work/${filename}`;
+    const title = filename.replace(/\.[^.]+$/, '').replace(/\s+/g, ' ').trim();
+    return `
+      <div class="work-card-sm reveal">
+        <img src="${src}" alt="${title}" loading="lazy">
+        <div class="work-card-info">
+          <div class="work-tag">DESIGN WORK</div>
+          <div class="work-section-title">${title}</div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function renderAdditionalReels() {
+  const reels = [
+    { filename: "1. Ai Tools for Professionals.mp4", title: "AI Tools for Professionals" },
+    { filename: "2. Employee Salary Tax.mp4", title: "Employee Salary Tax" },
+    { filename: "3. AI video .mp4", title: "AI Video" },
+    { filename: "4. Digital Marketing with Ai mp4.mp4", title: "Digital Marketing with AI" },
+    { filename: "5. SSF Training.mp4", title: "SSF Training" },
+    { filename: "6. Excel for Financial Statement.mp4", title: "Excel for Financial Statement" },
+    { filename: "7. Practice Video edit .mp4", title: "Practice Video Edit" },
+    { filename: "8. Job Vancany.mp4", title: "Job Vacancy" },
+    { filename: "9. AI Video Edit.mp4", title: "AI Video Edit" },
+    { filename: "10. AI video training.mp4", title: "AI Video Training" },
+    { filename: "11. Hr kurakani Hr videos.mp4", title: "HR Kurakani Videos" },
+    { filename: "12. Animated video .mp4", title: "Animated Video" },
+    { filename: "13.Training.mp4", title: "Training" },
+    { filename: "14. Animated Motion Video.mp4", title: "Animated Motion Video" },
+    { filename: "15. Motion Graphic Annimation .mp4", title: "Motion Graphic Animation" },
+    { filename: "16. All Rounder Cook Story.mp4", title: "All-Rounder Cook Story" },
+    { filename: "17. Daashain Video.mp4", title: "Dashain Video" },
+    { filename: "18. Training Video.mp4", title: "Training Video" },
+    { filename: "19. MD  Highlights.mp4", title: "MD Highlights" },
+    { filename: "20. Tutorial Video .mp4", title: "Tutorial Video" },
+    { filename: "21. Tutorial Video.mp4", title: "Tutorial Video" },
+    { filename: "22. Tutorial Video .mp4", title: "Tutorial Video" },
+    { filename: "23 SSF Video .mp4", title: "SSF Video" }
+  ];
+  const reelGrid = document.getElementById('reelGrid');
+
+  reelGrid.innerHTML = reels.map((reel, index) => `
+    <div class="reel-card reveal">
+      <div class="reel-video-container">
+        <video controls autoplay muted loop playsinline preload="metadata">
+          <source src="images/Reel/${encodeURIComponent(reel.filename)}" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="reel-card-info">
+        <div class="reel-card-title">${String(index + 1).padStart(2, '0')}. ${reel.title}</div>
+        <div class="reel-card-desc">Video reel ${index + 1} of ${reels.length}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
 // Observe existing reveal elements
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
@@ -668,6 +685,9 @@ window.renderSkillsGrid = function() {
 document.addEventListener('DOMContentLoaded', () => {
   renderNavigation();
   renderSkillsGrid();
+  renderAdditionalPortfolio();
+  renderAdditionalReels();
+  document.querySelectorAll('#workGallery .reveal, #reelGrid .reveal').forEach(el => observer.observe(el));
 });
 </script>
 </body>
